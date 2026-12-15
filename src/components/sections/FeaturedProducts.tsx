@@ -33,9 +33,6 @@ const HorizontalProductCard = ({ product }: { product: ProductSpec }) => {
 
             {/* Information */}
             <div className="md:col-span-3 p-6 flex flex-col justify-center">
-                <p className="text-teal text-sm font-medium mb-1 font-[family-name:var(--font-bengali)]">
-                    {product.brand === 'chamok' ? 'চমক' : 'বায়োটেক'}
-                </p>
                 <h3 className="text-navy font-semibold text-2xl mb-2 font-[family-name:var(--font-bengali)]">{product.nameBn}</h3>
                 <p className="text-bodyGray text-sm leading-relaxed font-[family-name:var(--font-bengali)]">
                     {product.descriptionBn}

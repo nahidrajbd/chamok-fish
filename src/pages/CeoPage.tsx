@@ -53,9 +53,6 @@ export default function CeoPage() {
 
                         {/* Identity */}
                         <div className="flex-1 pt-2">
-                            <p className="text-teal text-sm font-medium mb-3">
-                                Founder & Managing Director
-                            </p>
                             <h1 className="text-navy font-semibold leading-tight mb-2 font-[family-name:var(--font-bengali)]">
                                 মো. খায়রুল বাশার
                             </h1>

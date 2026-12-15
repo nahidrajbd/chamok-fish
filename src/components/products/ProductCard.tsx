@@ -14,11 +14,6 @@ const feedTypeLabels: Record<string, string> = {
     mash: 'ম্যাশ',
 };
 
-const brandLabel: Record<string, string> = {
-    chamok: 'চমক',
-    biotech: 'বায়োটেক',
-};
-
 function getProteinDisplay(protein: ProductSpec['protein']): string {
     if (protein.general) return `${protein.general}%`;
     if (protein.premium && protein.economy) return `${protein.economy}%–${protein.premium}%`;
@@ -55,9 +50,6 @@ export function ProductCard({ product, className }: ProductCardProps) {
 
             {/* Information */}
             <div className="md:col-span-3 p-6 flex flex-col justify-center">
-                <p className="text-teal text-sm font-medium mb-1 font-[family-name:var(--font-bengali)]">
-                    {brandLabel[product.brand]}
-                </p>
                 <h3 className="text-navy font-semibold text-2xl mb-2 font-[family-name:var(--font-bengali)]">{product.nameBn}</h3>
                 <p className="text-bodyGray text-sm leading-relaxed font-[family-name:var(--font-bengali)]">
                     {product.descriptionBn}

@@ -17,22 +17,11 @@ const feedTypeLabels: Record<string, string> = {
     mash: 'ম্যাশ (Mash)',
 };
 
-const feedTypeShort: Record<string, string> = {
-    floating: 'ভাসমান',
-    sinking: 'ডুবন্ত',
-    mash: 'ম্যাশ',
-};
-
 const fishLabels: Record<string, string> = {
     tilapia: 'তেলাপিয়া',
     carp: 'কার্প (রুই/কাতলা/মৃগেল)',
     pangas: 'পাঙ্গাস',
     nursery: 'রেণু / পোনা',
-};
-
-const brandLabel: Record<string, string> = {
-    chamok: 'চমক',
-    biotech: 'বায়োটেক',
 };
 
 function buildProteinRows(protein: (typeof products)[0]['protein']) {
@@ -91,10 +80,7 @@ export default function ProductDetailPage() {
                         <ArrowLeft className="w-4 h-4" />
                         সব পণ্য দেখুন
                     </Link>
-                    <p className="text-white/70 text-sm mb-2 font-[family-name:var(--font-bengali)]">
-                        {brandLabel[product.brand]} ব্র্যান্ড • {feedTypeShort[product.feedType]}
-                    </p>
-                    <h1 className="text-white font-semibold text-3xl sm:text-4xl mt-1 mb-2 font-[family-name:var(--font-bengali)]">
+                    <h1 className="text-white font-semibold text-3xl sm:text-4xl mb-2 font-[family-name:var(--font-bengali)]">
                         {product.nameBn}
                     </h1>
                     <p className="text-white/70 text-base max-w-2xl font-[family-name:var(--font-bengali)]">
